@@ -9,8 +9,11 @@
 
 
 asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+notas = []
 
-for i in asignaturas:
-    pregunta = float (input (f"que nota ha sacado en {i}: "))
+for asignatura in asignaturas:
+    nota = float(input(f"¿Qué nota has sacado en {asignatura}? "))
+    notas.append(nota) #añade el valor de nota al final de la lista notas.
 
-    print (f" has sacado un {pregunta} en {i}")
+for i in range(len(asignaturas)):
+    print(f"En {asignaturas[i]} has sacado {notas[i]}")

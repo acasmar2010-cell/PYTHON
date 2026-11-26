@@ -4,13 +4,9 @@
 #pantalla el mensaje Yo estudio <asignatura>, donde <asignatura> es cada
 #una de las asignaturas de la lista.
 
-import random
 
 
 asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
 
-aleatorio = random.randint(0, 4) 
-
-estudio = asignaturas[aleatorio]
-
-print (f"yo estudio {estudio}")
+for asignatura in asignaturas:
+    print(f"Yo estudio {asignatura}")

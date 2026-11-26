@@ -1,14 +1,11 @@
-##Ejercicio 9 
-# Escribir un programa que almacene la cadena de caracteres contraseña en una variable, 
-# pregunte al usuario por la contraseña hasta que introduzca la contraseña correcta. 
+#4.El bucle exterior controla cuántas letras se muestran en cada fila, y el bucle interior imprime una por una desde el principio de la palabra hasta esa posición.
 
-contra = "papa"
 
-while True:
-    correcta = input ("cual es la contraseña: ")
-    if correcta == contra:
-        print ("contraseña correcta")
-        break
-    else:
-                print("contraseña incorrecta vueleve a inetentar: ")
-    
+
+palabra = input("Escribe una palabra: ")
+
+for i in range (1, len(palabra),0 ,-1):
+    for j in range(i):
+        print (palabra[j] , end="")
+    print () 
+   

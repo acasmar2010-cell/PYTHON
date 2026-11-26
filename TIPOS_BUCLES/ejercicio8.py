@@ -3,7 +3,7 @@
 
 num = int (input("dime un numero entero: "))
 resultado = ""
-for i in range (0 , num + 1):
+for i in range (0 , num ):
     if i % 2 != 0:
         resultado =  str(i) + " " +resultado 
 

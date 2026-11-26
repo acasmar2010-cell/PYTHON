@@ -14,4 +14,4 @@ unidades = int(input("Introduce el número de unidades: "))
 coste_total = precio * unidades
 
 
-print(f" el Producto es: {producto}, tiene un precio de:{precio:9.2f}, sus unidades son:{unidades:3d} y en Total es:{coste_total:11.2f}")
+print(f" el Producto es: {producto}, tiene un precio de:{precio:9.2f}, sus unidades son:{unidades:03d} y en Total es:{coste_total:11.2f}")
